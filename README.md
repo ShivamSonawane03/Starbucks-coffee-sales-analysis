@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="file/Starbucks_Image.png" alt="Starbucks Store" width="850">
+  <img src="Starbucks_Image.png" alt="Starbucks Store" width="850">
 </p>
 ---
 
